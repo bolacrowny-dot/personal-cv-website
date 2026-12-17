@@ -1,1 +1,11 @@
-hi
+h1 {
+  color: red;
+}
+
+.heading {
+  color: blue;
+}
+
+#title {
+  color: green;
+}
