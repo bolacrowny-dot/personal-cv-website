@@ -13,3 +13,6 @@ h1 {
 .heading {
   color: purple;
 }
+#title {
+  color: purple !important;
+}
