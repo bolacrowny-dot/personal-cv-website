@@ -16,7 +16,7 @@ h1 {
 }
 
 .heading {
-  color: purple;
+  color: purple !important;
 }
 
 /* Specificity scores for my selectors:
