@@ -18,3 +18,11 @@ h1 {
 .heading {
   color: purple;
 }
+
+/* Specificity scores for my selectors:
+body { } = 0,0,0,1
+h1 { } = 0,0,0,1
+p { } = 0,0,0,1
+.heading { } = 0,0,1,0
+#title { } = 0,1,0,0
+*/
