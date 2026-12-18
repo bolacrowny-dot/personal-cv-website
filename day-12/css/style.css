@@ -36,3 +36,6 @@ h2 {
 .hero h1, .hero p {
   color: white;
 }
+.hero a {
+  color: white;
+}
