@@ -3,3 +3,17 @@ body {
   font-family: Arial;
   background: #f0f0f0;
 }
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #0b2a6b;
+  color: white;
+  padding: 15px;
+}
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
