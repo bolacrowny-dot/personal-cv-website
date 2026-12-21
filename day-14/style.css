@@ -35,3 +35,13 @@ body {
   padding: 5px 10px;
   border-radius: 20px;
 }
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #0b2a6b;
+  color: white;
+  padding: 12px 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
