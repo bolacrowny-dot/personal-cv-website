@@ -45,3 +45,21 @@ body {
   border-radius: 50%;
   text-decoration: none;
 }
+.overlap-box {
+  position: absolute;
+  width: 150px;
+  padding: 20px;
+  color: white;
+}
+.box1 {
+  background: red;
+  top: 380px;
+  left: 50px;
+  z-index: 1;
+}
+.box2 {
+  background: green;
+  top: 410px;
+  left: 100px;
+  z-index: 2;
+}
