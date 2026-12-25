@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  font-size: 1rem;
+}
+
+/* Navbar - phone first, stack */
+.navbar {
+  background: #111827;
+  padding: 1rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+header {
+  background: #2563eb;
+  color: white;
+  text-align: center;
+  padding: 2rem 1.25rem;
+}
+
+/* Gallery - phone first, 1 column */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  width: 100%;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding-bottom: 1rem;
+  width: 100%;
+}
+
+.card img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card h3 {
+  margin: 0.625rem 0 0.3125rem;
+  font-size: 1.125rem;
+}
+
+.card p {
+  color: #555;
+  padding: 0 0.625rem;
+}
+
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Tablet - 768px and up */
+@media (min-width: 768px) {
+  .navbar ul {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop - 1024px and up */
+@media (min-width: 1024px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
