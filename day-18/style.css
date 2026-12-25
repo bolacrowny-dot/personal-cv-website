@@ -47,3 +47,26 @@ section:hover {
   transform: translateY(-4px);
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
 }
+.navbar a {
+  transition: color 0.3s ease;
+}
+.navbar a:hover { color: var(--accent); }
+.navbar a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.navbar a:active { color: var(--accent); }
+
+.back-to-top {
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.back-to-top:hover {
+  background: var(--accent);
+  color: var(--text);
+  transform: translateY(-2px);
+}
+.back-to-top:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.back-to-top:active { transform: scale(0.97); }
