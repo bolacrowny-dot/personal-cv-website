@@ -1,54 +1,49 @@
-// 1. Array of 5 hobbies
 let hobbies = ["Coding", "Reading", "Music", "Cooking", "Travelling"];
 
-// 2. push() add one, pop() remove last one
+console.log(hobbies[0]);
+console.log(hobbies.length);
+
 hobbies.push("Photography");
 hobbies.pop();
+hobbies[1] = "Drawing";
 
-// Show hobbies with for...of loop
 let hobbyList = document.getElementById("hobbyList");
 
 for (let hobby of hobbies) {
+  console.log("I enjoy " + hobby);
   hobbyList.innerHTML += "<li>" + hobby + "</li>";
 }
 
-// 3. for loop 1 to 10
 let countText = "";
-
 for (let i = 1; i <= 10; i++) {
+  console.log(i);
   countText += i + " ";
 }
-
 document.getElementById("count").textContent = countText;
 
-// 4. Times table for 7
 let tableText = "";
-
-for (let i = 1; i <= 10; i++) {
+for (let i = 1; i <= 12; i++) {
+  console.log("7 x " + i + " = " + (7 * i));
   tableText += "7 x " + i + " = " + (7 * i) + "<br>";
 }
-
 document.getElementById("timesTable").innerHTML = tableText;
 
-// 5. while countdown 5 to 1
 let countdownText = "";
 let number = 5;
-
 while (number >= 1) {
+  console.log(number);
   countdownText += number + " ";
   number--;
 }
-
+console.log("Go!");
 countdownText += "Go!";
 document.getElementById("countdown").textContent = countdownText;
 
-// 6. Sum of numbers
 let numbers = [10, 20, 30, 40];
 let total = 0;
-
 for (let num of numbers) {
   total += num;
 }
-
+console.log("Total = " + total);
 document.getElementById("total").textContent =
   "Total of " + numbers.join(" + ") + " = " + total;
