@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background-color: white;
+  transition: background-color 0.5s;
+}
+
+.highlight {
+  color: teal;
+  background-color: #e0f2f1;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 5px;
+  font-weight: bold;
+}
+
+img {
+  margin-top: 15px;
+  border-radius: 10px;
+  max-width: 100%;
+}
