@@ -29,3 +29,25 @@ liveName.addEventListener("input", function () {
     preview.textContent = "Hello, " + liveName.value + "!";
   }
 });
+const signupForm = document.querySelector("#signupForm");
+const nameInput = document.querySelector("#nameInput");
+const emailInput = document.querySelector("#emailInput");
+const message = document.querySelector("#message");
+
+signupForm.addEventListener("submit", function (event) {
+  event.preventDefault();
+
+  const name = nameInput.value.trim();
+  const email = emailInput.value.trim();
+
+  if (name === "" || email === "") {
+    message.textContent = "Please fill in all fields.";
+    message.style.color = "red";
+  } else if (!email.includes("@") || !email.includes(".")) {
+    message.textContent = "Please enter a valid email.";
+    message.style.color = "red";
+  } else {
+    message.textContent = "Welcome, " + name + "! Sign up successful.";
+    message.style.color = "green";
+  }
+});
