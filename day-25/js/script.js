@@ -19,3 +19,13 @@ resetBtn.addEventListener("click", function () {
   count = 0;
   countDisplay.textContent = count;
 });
+const liveName = document.querySelector("#liveName");
+const preview = document.querySelector("#preview");
+
+liveName.addEventListener("input", function () {
+  if (liveName.value === "") {
+    preview.textContent = "Hello, name!";
+  } else {
+    preview.textContent = "Hello, " + liveName.value + "!";
+  }
+});
