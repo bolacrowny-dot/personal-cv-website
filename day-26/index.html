@@ -34,6 +34,25 @@ const questions = [
 let currentQuestion = 0;
 let score = 0;
 let selectedAnswer = null;
+function showQuestion() {
+  selectedAnswer = null;
+  document.getElementById("feedbackText").textContent = "";
+  let q = questions[currentQuestion];
+  document.getElementById("questionText").textContent = q.question;
+
+  let container = document.getElementById("optionsContainer");
+  container.innerHTML = "";
+
+  q.options.forEach(function(option, index) {
+    let btn = document.createElement("button");
+    btn.textContent = option;
+    btn.className = "optionBtn";
+    btn.onclick = function() { selectedAnswer = index; };
+    container.appendChild(btn);
+  });
+}
+
+showQuestion();
 </script>
 
 </body>
