@@ -61,6 +61,12 @@ function showQuestion() {
     container.appendChild(btn);
   });
 }
+// Form submit event with preventDefault
+document.getElementById("nameForm").addEventListener("submit", function(event) {
+  event.preventDefault();
+  let name = document.getElementById("nameInput").value;
+  document.getElementById("welcomeText").textContent = "Welcome, " + name + " ❤️";
+});
 
 showQuestion();
 document.getElementById("nextBtn").onclick = function() {
