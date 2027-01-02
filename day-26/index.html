@@ -53,6 +53,30 @@ function showQuestion() {
 }
 
 showQuestion();
+document.getElementById("nextBtn").onclick = function() {
+  if (selectedAnswer === null) {
+    document.getElementById("feedbackText").textContent = "Please choose an answer first ❤️";
+    return;
+  }
+
+  if (selectedAnswer === questions[currentQuestion].correct) {
+    score++;
+    document.getElementById("feedbackText").textContent = "Correct! ✅";
+  } else {
+    document.getElementById("feedbackText").textContent = "Not quite. You are still valuable ❤️";
+  }
+
+  document.getElementById("scoreText").textContent = "Score: " + score;
+  currentQuestion++;
+
+  setTimeout(function() {
+    if (currentQuestion < questions.length) {
+      showQuestion();
+    } else {
+      showResult();
+    }
+  }, 1000);
+};
 </script>
 
 </body>
