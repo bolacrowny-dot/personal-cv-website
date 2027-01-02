@@ -7,6 +7,7 @@
   h1 { color: #b03060; }
   button { padding: 12px 20px; margin: 6px; border: none; border-radius: 10px; background: #b03060; color: white; font-size: 16px; }
   .optionBtn { display: block; width: 90%; margin: 10px auto; background: white; color: black; border: 2px solid #b03060; }
+.selected { background: #b03060 !important; color: white !important; }
 </style>
 </head>
 <body>
@@ -47,7 +48,11 @@ function showQuestion() {
     let btn = document.createElement("button");
     btn.textContent = option;
     btn.className = "optionBtn";
-    btn.onclick = function() { selectedAnswer = index; };
+    btn.onclick = function() {
+  selectedAnswer = index;
+  document.querySelectorAll(".optionBtn").forEach(b => b.classList.remove("selected"));
+  btn.classList.add("selected");
+};
     container.appendChild(btn);
   });
 }
@@ -77,6 +82,23 @@ document.getElementById("nextBtn").onclick = function() {
     }
   }, 1000);
 };
+function showResult() {
+  document.getElementById("quizContainer").style.display = "none";
+  let message = score >= 4 ? "Powerful woman! You know your worth 👑" : "Keep growing sis, your worth journey don start ❤️";
+  document.getElementById("resultContainer").innerHTML =
+    "<h2>Your Score: " + score + " / " + questions.length + "</h2>" +
+    "<p>" + message + "</p>" +
+    "<button onclick='restartQuiz()'>Restart Quiz</button>";
+}
+
+function restartQuiz() {
+  currentQuestion = 0;
+  score = 0;
+  document.getElementById("scoreText").textContent = "Score: 0";
+  document.getElementById("resultContainer").innerHTML = "";
+  document.getElementById("quizContainer").style.display = "block";
+  showQuestion();
+}
 </script>
 
 </body>
