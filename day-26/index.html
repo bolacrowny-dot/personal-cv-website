@@ -14,6 +14,11 @@
 
   <h1>Know Your Worth Quiz ❤️</h1>
   <p id="scoreText">Score: 0</p>
+<form id="nameForm">
+  <input id="nameInput" placeholder="Enter your name, sis">
+  <button type="submit">Start</button>
+</form>
+<p id="welcomeText"></p>
 
   <div id="quizContainer">
     <h2 id="questionText">Question will show here</h2>
@@ -82,9 +87,22 @@ document.getElementById("nextBtn").onclick = function() {
     }
   }, 1000);
 };
+// This function takes score as parameter and returns a message
+function getMessage(score) {
+  if (score >= 4) {
+    return "Powerful woman! You know your worth 👑";
+  } else {
+    return "Keep growing sis, your worth journey don start ❤️";
+  }
+}
+
+// This function calculates percentage and returns it
+function calculatePercentage(score, total) {
+  return Math.round((score / total) * 100);
+}
 function showResult() {
   document.getElementById("quizContainer").style.display = "none";
-  let message = score >= 4 ? "Powerful woman! You know your worth 👑" : "Keep growing sis, your worth journey don start ❤️";
+  let message = getMessage(score) + " (" + calculatePercentage(score, questions.length) + "%)";
   document.getElementById("resultContainer").innerHTML =
     "<h2>Your Score: " + score + " / " + questions.length + "</h2>" +
     "<p>" + message + "</p>" +
